@@ -1,0 +1,23 @@
+{
+  "name": "superpowers-marketplace",
+  "owner": {
+    "name": "Adam Kronoff",
+    "email": "adam@neolab.com"
+  },
+  "metadata": {
+    "description": "Custom superpowers fork optimized for Pro plan usage",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "superpowers",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/akronoff/superpowers.git"
+      },
+      "description": "Streamlined skills library for Pro plan: TDD, debugging, collaboration patterns (no multi-agent skills)",
+      "version": "1.0.0",
+      "strict": true
+    }
+  ]
+}
